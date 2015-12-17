@@ -1,0 +1,1 @@
+Welcome to the BuddyPress-Like wiki, this area will be used to publically organise information on the BuddyPress Like plugin.
